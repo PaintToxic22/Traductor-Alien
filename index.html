@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Idioma Alienígena</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="neon-text">Generador de Idioma Alienígena</h1>
+        
+        <div class="input-area">
+            <textarea id="inputText" placeholder="Escribe tu texto aquí para convertirlo a idioma alienígena..."></textarea>
+            <div class="buttons">
+                <button id="translateBtn" class="neon-btn">Traducir</button>
+                <button id="randomBtn" class="neon-btn">Texto Aleatorio</button>
+                <button id="copyBtn" class="neon-btn">Copiar</button>
+                <button id="audioBtn" class="neon-btn">Audio <span class="audio-status">OFF</span></button>
+            </div>
+            <div class="settings">
+                <label class="setting-label">
+                    <input type="checkbox" id="animateText" checked>
+                    <span class="neon-checkbox"></span>
+                    Animar texto
+                </label>
+                <label class="setting-label">
+                    <input type="checkbox" id="playSound" checked>
+                    <span class="neon-checkbox"></span>
+                    Efectos de sonido
+                </label>
+                <div class="speed-setting">
+                    <span>Velocidad: </span>
+                    <input type="range" id="animationSpeed" min="10" max="200" value="50">
+                </div>
+            </div>
+        </div>
+        
+        <div class="output-area">
+            <h2 class="neon-text-small">Resultado:</h2>
+            <div id="outputText" class="alien-text"></div>
+        </div>
+        
+        <div class="translator-info">
+            <button id="toggleInfo" class="info-btn">ℹ️ Mostrar información del traductor</button>
+            <div id="infoPanel" class="info-panel hidden">
+                <h3 class="neon-text-small">Sobre el traductor alienígena</h3>
+                <p>Este traductor utiliza símbolos rúnicos antiguo nórdicos y otros caracteres especiales para crear un aspecto alienígena.</p>
+                <p>Las vocales, consonantes y signos de puntuación se traducen a diferentes símbolos alienígenas de forma consistente.</p>
+                <p>Puedes copiar y pegar el resultado en cualquier lugar que acepte texto Unicode.</p>
+                <p>Presiona la tecla F11 para una experiencia en pantalla completa.</p>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="neon-text-small">
+        Creado con tecnología alienígena avanzada &copy; 2025
+    </footer>
+    
+    <div id="audioVisualizer" class="visualizer hidden"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
